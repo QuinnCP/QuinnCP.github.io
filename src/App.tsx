@@ -18,7 +18,9 @@ type CheckoutStatus = 'idle' | 'loading' | 'error' | 'cancelled';
 
 const STORAGE_KEY = 'pottery-rib-design-v1';
 const VIEW_BOX = { width: 820, height: 560 };
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? '').replace(/\/+$/, '');
+const API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL ?? 'https://custompotteryrib.vercel.app'
+).replace(/\/+$/, '');
 
 function readStoredDesign(): DesignModel {
   try {
