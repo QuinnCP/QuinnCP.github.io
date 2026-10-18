@@ -41,7 +41,7 @@ Copy `.env.example` to `.env` and fill in real values for your environment.
 - `VITE_API_BASE_URL=https://your-vercel-app.vercel.app`
 
 ### GitHub Pages frontend
-Only public values belong in the GitHub Pages build, such as `VITE_API_BASE_URL` if the frontend must call the deployed Vercel API.
+The GitHub Pages workflow sets the public `VITE_API_BASE_URL` build value to `https://custompotteryrib.vercel.app`. If the Vercel backend URL changes, update the `Build site` step in `.github/workflows/deploy.yml` and redeploy the frontend.
 
 ## Stripe setup checklist
 
