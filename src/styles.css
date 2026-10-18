@@ -1,22 +1,22 @@
 :root {
   font-family: Inter, "Segoe UI", sans-serif;
   line-height: 1.5;
-  color: #221f1c;
-  background: #f6f2eb;
+  color: #2b201c;
+  background: #f7f2eb;
   font-weight: 400;
   color-scheme: light;
   --canvas-bg: #fdfaf4;
   --panel-bg: rgba(255, 255, 255, 0.7);
   --panel-border: rgba(42, 37, 35, 0.18);
-  --ink: #221f1c;
-  --muted: #655d59;
+  --ink: #2b201c;
+  --muted: #685a52;
   --soft: #d8cab4;
-  --tint: #c97c58;
-  --shape-fill: #f1e4d1;
-  --shape-stroke: #2f2a28;
-  --handle: #a75e3d;
-  --handle-active: #7a3d2b;
-  --guide: rgba(42, 37, 35, 0.28);
+  --tint: #bf7152;
+  --shape-fill: #f0dfc8;
+  --shape-stroke: #2e221f;
+  --handle: #a85f3d;
+  --handle-active: #7e402b;
+  --guide: rgba(46, 34, 31, 0.28);
 }
 
 * {
@@ -93,29 +93,14 @@ button {
   transform: translateY(-1px);
 }
 
-.button.primary {
-  background: var(--ink);
-  color: #f8f5f1;
-  border-color: var(--ink);
-}
-
 .button.secondary {
-  background: rgba(201, 124, 88, 0.08);
-  border-color: rgba(201, 124, 88, 0.22);
-}
-
-.button.ghost {
-  background: rgba(255, 255, 255, 0.4);
-}
-
-.button.small {
-  padding: 0.55rem 0.9rem;
-  font-size: 0.85rem;
+  background: rgba(191, 113, 82, 0.08);
+  border-color: rgba(191, 113, 82, 0.22);
 }
 
 .workspace {
   display: grid;
-  grid-template-columns: minmax(0, 2.1fr) minmax(308px, 420px);
+  grid-template-columns: minmax(0, 2.05fr) minmax(288px, 420px);
   gap: 24px;
   padding-top: 24px;
 }
@@ -145,8 +130,8 @@ button {
   align-items: center;
   justify-content: center;
   border-radius: 999px;
-  background: rgba(201, 124, 88, 0.09);
-  border: 1px solid rgba(201, 124, 88, 0.18);
+  background: rgba(191, 113, 82, 0.09);
+  border: 1px solid rgba(191, 113, 82, 0.18);
   color: var(--muted);
   padding: 0.35rem 0.7rem;
   font-size: 0.74rem;
@@ -190,7 +175,6 @@ button {
   stroke: var(--handle);
   stroke-width: 2;
   cursor: grab;
-  transition: transform 0.12s ease;
 }
 
 .drag-handle.active {
@@ -244,6 +228,7 @@ button {
 .input-shell input {
   flex: 1;
   border: none;
+  appearance: textfield;
   background: transparent;
   color: var(--ink);
   padding: 0.85rem 0;
@@ -256,11 +241,6 @@ button {
 .input-shell input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
-}
-
-.input-shell input[type='number'] {
-  appearance: textfield;
-  -moz-appearance: textfield;
 }
 
 .unit {
@@ -306,6 +286,24 @@ button {
   margin: 0.5rem 0 0;
   font-size: 1rem;
   font-weight: 600;
+}
+
+.purchase-button {
+  width: 100%;
+  margin-top: 20px;
+  border: none;
+  border-radius: 16px;
+  background: #2f221f;
+  color: #f8f3ee;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.95rem 1rem;
+  transition: opacity 0.2s ease;
+}
+
+.purchase-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
 }
 
 @media (max-width: 960px) {
