@@ -306,11 +306,15 @@ function App() {
         }),
       });
 
-      const body = (await response.json().catch(() => ({}))) as { error?: string; checkoutUrl?: string };
+      const body = (await response.json().catch(() => ({}))) as {
+        error?: string | { message?: string };
+        checkoutUrl?: string;
+      };
 
       if (!response.ok || !body.checkoutUrl) {
         setCheckoutStatus('error');
-        setValidationMessage(body.error ?? 'Unable to create the checkout session right now.');
+        const errorMessage = typeof body.error === 'string' ? body.error : body.error?.message;
+        setValidationMessage(errorMessage ?? 'Unable to create the checkout session right now.');
         return;
       }
 

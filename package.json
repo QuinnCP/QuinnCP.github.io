@@ -22,7 +22,8 @@
   "homepage": "https://github.com/QuinnCP/QuinnCP.github.io#readme",
   "dependencies": {
     "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react-dom": "^19.3.0",
+    "stripe": "^23.0.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
