@@ -1,0 +1,6 @@
+.container{width:50%;max-width:1000px;margin:0 auto}
+img{width:100%;height:auto}
+nav a{margin-right:1em}
+
+/* Phones and small windows: use most of the screen */
+@media (max-width:900px){.container{width:90%}}
