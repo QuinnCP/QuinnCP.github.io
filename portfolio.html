@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
+<div class="container wide">
 
 <header>
     <h1>Quinn Craven-Pittman</h1>
@@ -22,51 +22,169 @@
 </header>
 
 <main>
-<h2>Portfolio</h2>
-
-<h3>5-Axis 3D Printer Conversion</h3>
-<p>A Voron 2.4 converted into a 5-axis printer with 3D-printed hardware and a Duet3D 6HC control board.</p>
-<img src="img/printer-aluminum.jpg" alt="Voron 2.4 printer with the original aluminum 5-axis kit" width="429" height="286">
-<p>When I joined the lab, its working 5-axis printer was made of bent aluminum, which made changes expensive. I was tasked with redesigning it to be 3D printed.</p>
-<img src="img/printer-simulation.jpg" alt="Stress simulation of a printer bracket" width="429" height="286">
-<p>Plastic needed very different geometry to stay stiff. I used stress simulation and shape optimization in Fusion 360 to find weak points before printing.</p>
-<img src="img/printer-current.jpg" alt="Current 3D-printed 5-axis bed" width="429" height="286">
-<p>The current design needs very little support material to print.</p>
-<img src="img/printer-knight.jpg" alt="Chess knight being printed on the tilted 5-axis bed" width="429" height="286">
-<p>This knight is one of our first prints. Learn more at <a href="https://quinteer.com">quinteer.com</a>.</p>
+<h2>Projects</h2>
+<ul>
+    <li><a href="#seed">Seed Lab: Vacuum Seed Pickup</a>: Hardware I design as a mechanical design engineer for a university research lab.</li>
+    <li><a href="#printer">5-Axis 3D Printer Conversion</a>: A Voron 2.4 converted into a 5-axis printer with 3D-printed hardware and a Duet3D 6HC control board.</li>
+    <li><a href="#plane">RC Plane</a>: A laser-cut and 3D-printed aircraft that began as my high school senior project and continues as a personal project.</li>
+    <li><a href="#frc">FRC Robotics</a>: FRC Team 8016, Robot Driver, Mechanical Lead, and Team Captain</li>
+</ul>
 
 <hr>
 
-<h3>Seed Lab: Vacuum Seed Pickup</h3>
-<p>Hardware I design for a university research lab. The lab needed to lift seeds off a conveyor belt, and earlier designs were too slow and had too many moving parts.</p>
-<img src="img/seed-sketch.jpg" alt="Notebook sketch of the cyclone separator" width="429" height="286">
-<p>My first design used four tubes leading to cyclone separators. They lost too much pressure, so seeds failed to lift about 20% of the time.</p>
-<img src="img/seed-expansion-chambers.jpg" alt="CAD model of the expansion chamber system over a conveyor" width="429" height="286">
-<p>I replaced the cyclones with expansion chambers and doubled the tubes to eight. The lab now uses this system. An Arduino switches the solenoids, taking commands from a machine vision program.</p>
-<img src="img/seed-light-mount.jpg" alt="Organic-shaped 3D-printed light mount around a camera lens" width="429" height="286">
-<p>I also designed this light mount to improve the lab's seed images, using generative design in Fusion 360.</p>
+<section id="seed">
+<h2>Seed Lab: Vacuum Seed Pickup</h2>
+<p>Sept 2026 – Present<br>Hardware I design as a mechanical design engineer for a university research lab.</p>
+<ol class="steps">
+    <li>
+        <div class="pic"><img src="img/seed-problem.jpg" alt="Seed conveyor with wiring and an Arduino" width="1200" height="800" loading="lazy"></div>
+        <h3>The Problem</h3>
+        <p>The lab needed a system to lift seeds off a conveyor belt. Previous designs were too slow and had too many moving parts.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/seed-sketch.jpg" alt="Notebook sketch of the cyclone separator" width="1200" height="800" loading="lazy"></div>
+        <h3>Cyclone Separator Prototype</h3>
+        <p>My first design placed four tubes above the conveyor. Each led to a cyclone separator, with solenoids controlling the airflow to a pump.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/seed-suction-test.jpg" alt="Solenoids and air tubes connected for testing" width="1200" height="800" loading="lazy"></div>
+        <h3>Testing Suction</h3>
+        <p>The cyclone separators caused a large pressure drop, so seeds failed to lift about 20% of the time.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/seed-expansion-chambers.jpg" alt="CAD model of the expansion chambers over the conveyor" width="1200" height="800" loading="lazy"></div>
+        <h3>Switching to Expansion Chambers</h3>
+        <p>I replaced the cyclones with expansion chambers to recover the lost suction and doubled the tubes to eight for better belt coverage. The lab now uses this system.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/seed-mosfet.svg" alt="N-channel MOSFET symbol" width="1200" height="800" loading="lazy"></div>
+        <h3>Electronics</h3>
+        <p>I learned to use MOSFETs to switch the 12V solenoids. An Arduino drives them, taking serial commands from an Ubuntu computer that runs a machine vision program.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/seed-light-mount.jpg" alt="Organic-shaped light mount around a camera lens" width="1200" height="800" loading="lazy"></div>
+        <h3>Generative Design Light Mount</h3>
+        <p>I also designed a light mount to improve the lab's seed images, using generative design in Fusion 360 to create an optimized, organic shape.</p>
+    </li>
+</ol>
+</section>
 
 <hr>
 
-<h3>FRC Robotics</h3>
-<p>FRC Team 8016: robot driver, mechanical lead, and team captain.</p>
-<img src="img/frc-summer-robot.jpg" alt="Robot with red 8016 bumpers" width="429" height="286">
-<p>We built this robot over a summer to train the new leadership. Its polycarbonate side panels cracked in competition. Building it taught me Onshape, Fusion CAM, manual milling, and CNC routing.</p>
-<img src="img/frc-season-robot.jpg" alt="CAD model of the competition season robot" width="429" height="286">
-<p>On the competition season robot, I learned four-bar linkages, pneumatics, and effective prototyping.</p>
-<img src="img/frc-competition.jpg" alt="Quinn with the robot at competition" width="429" height="286">
-<p>We ranked as high as 7th of 43 teams before a bent aluminum arm knocked us out.</p>
+<section id="printer">
+<h2>5-Axis 3D Printer Conversion</h2>
+<p>Sept 2024 – Present<br>A Voron 2.4 converted into a 5-axis printer with 3D-printed hardware and a Duet3D 6HC control board.</p>
+<ol class="steps">
+    <li>
+        <div class="pic"><img src="img/printer-aluminum.jpg" alt="Voron 2.4 with the aluminum 5-axis kit" width="1200" height="800" loading="lazy"></div>
+        <h3>Aluminum 5-Axis Printing Kit</h3>
+        <p>When I joined the lab, its working 5-axis printer was made of bent aluminum, which made iteration expensive. I was tasked with redesigning it to be 3D printed.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/printer-redesign.jpg" alt="Shape optimization of a printer arm" width="1200" height="800" loading="lazy"></div>
+        <h3>Redesigning the Axes</h3>
+        <p>Switching from aluminum to plastic required major geometry changes. I learned to increase stiffness by designing for a higher area moment of inertia.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/printer-simulation.jpg" alt="Stress simulation of a bracket" width="1200" height="800" loading="lazy"></div>
+        <h3>Simulation</h3>
+        <p>I taught myself static stress simulation and shape optimization in Fusion 360, which helped me find weak points in parts before printing them.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/printer-cad.jpg" alt="CAD model of the 5-axis bed" width="1200" height="800" loading="lazy"></div>
+        <h3>Design for Manufacturing and Assembly</h3>
+        <p>Designing for printability and assembly was the hardest part. Through iteration, I reached a design that needs very little support material.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/printer-current.jpg" alt="3D-printed 5-axis bed" width="1200" height="800" loading="lazy"></div>
+        <h3>Current Design</h3>
+        <p>We plan to open-source the hardware and offer our custom 5-axis printing software by subscription. The software is the focus of our research and has the most room to improve.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/printer-knight.jpg" alt="Chess knight printed on the tilted bed" width="1200" height="800" loading="lazy"></div>
+        <h3>Slicing and First Prints</h3>
+        <p>This knight is one of our first prints. The software slices the STL into hyperbolic layers, then uses the surface normals to calculate the machine's motion. Learn more at <a href="https://quinteer.com">quinteer.com</a>.</p>
+    </li>
+</ol>
+</section>
 
 <hr>
 
-<h3>RC Plane</h3>
-<p>A laser-cut and 3D-printed aircraft that began as my high school senior project.</p>
-<img src="img/plane-laser-cut-wing.jpg" alt="Laser-cut wooden wing frame" width="429" height="286">
-<p>More than 10 prototypes showed me that laser-cut wood was light but difficult to wrap cleanly, so I moved to 3D printing.</p>
-<img src="img/plane-first-flight.jpg" alt="First full RC plane before its flight test" width="429" height="286">
-<p>Two years in, I flew it for the first time and it crashed. The airframe and battery were too heavy.</p>
-<img src="img/plane-next-design.jpg" alt="CAD model of the next RC plane" width="429" height="286">
-<p>I switched to lightweight PLA and carbon fiber rods, and I'm now redesigning the full aircraft. My goal is to fly it in 2027.</p>
+<section id="plane">
+<h2>RC Plane</h2>
+<p>2023 – Present<br>A laser-cut and 3D-printed aircraft that began as my high school senior project and continues as a personal project.</p>
+<ol class="steps">
+    <li>
+        <div class="pic"><img src="img/plane-electronics.jpg" alt="Plane electronics laid out on a table" width="1200" height="800" loading="lazy"></div>
+        <h3>Choosing Electronics</h3>
+        <p>I started by selecting the electronics: a 30A motor, high-torque servos, an nRF24L01 transceiver, an Adafruit GPS module, and an Arduino Uno.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/plane-laser-cut-wing.jpg" alt="Laser-cut wooden wing frame" width="1200" height="800" loading="lazy"></div>
+        <h3>Laser-Cut Airfoil</h3>
+        <p>More than 10 prototypes showed me that laser-cut wood was not the best option. It was light but difficult to wrap cleanly in laminate, so I moved to 3D printing.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/plane-integration.jpg" alt="Arduino wired to an opened radio controller" width="1200" height="800" loading="lazy"></div>
+        <h3>Electronics Integration</h3>
+        <p>I taught myself Arduino programming and added an nRF24L01 to my radio controller, letting it send my inputs wirelessly between two Arduinos.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/plane-first-flight.jpg" alt="First full RC plane" width="1200" height="800" loading="lazy"></div>
+        <h3>First Flight Test</h3>
+        <p>Two years in, I flew the plane for the first time, and it crashed. The PLA airframe and battery were too heavy. The next version had to be lighter and more aerodynamic.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/plane-lightweight-wing.jpg" alt="Lightweight 3D-printed wing section" width="1200" height="800" loading="lazy"></div>
+        <h3>Lightweight PLA</h3>
+        <p>I switched to lightweight PLA, which has half the density but must be printed in vase mode. That required major design changes but cut significant weight. Carbon fiber rods replaced the wooden ones for stiffness.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/plane-next-design.jpg" alt="CAD model of the next plane" width="1200" height="800" loading="lazy"></div>
+        <h3>Next Design</h3>
+        <p>I am now redesigning the full aircraft to better balance weight, manufacturability, cost, and aerodynamics. My goal is to fly it in 2027.</p>
+    </li>
+</ol>
+</section>
+
+<hr>
+
+<section id="frc">
+<h2>FRC Robotics</h2>
+<p>2022 – 2024<br>FRC Team 8016, Robot Driver, Mechanical Lead, and Team Captain</p>
+<ol class="steps">
+    <li>
+        <div class="pic"><img src="img/frc-team.jpg" alt="Six people from the team standing outside" width="1200" height="800" loading="lazy"></div>
+        <h3>Joining the Team</h3>
+        <p>I joined my junior year as the robot driver. That season we won the San Francisco Regional and qualified for the World Championship in Houston.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/frc-championship.jpg" alt="Crowded arena at the World Championship" width="1200" height="800" loading="lazy"></div>
+        <h3>The World Championship</h3>
+        <p>Seeing the robots at the championship showed me how exciting engineering could be. I came home and took on a larger role as Mechanical Captain.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/frc-summer-cad.jpg" alt="CAD model of the summer robot" width="1200" height="800" loading="lazy"></div>
+        <h3>Summer Project</h3>
+        <p>That summer, I worked on a small team to build a robot for a recreational competition. The goal was to teach the new leadership, including me, how to build a robot.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/frc-summer-robot.jpg" alt="Finished summer robot with red 8016 bumpers" width="1200" height="800" loading="lazy"></div>
+        <h3>Design Flaws and Lessons Learned</h3>
+        <p>The robot's weak polycarbonate side panels cracked in competition. Building it taught me Onshape, Fusion CAM, manual milling, and CNC routing, which prepared me for the official season.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/frc-season-robot.jpg" alt="CAD model of the season robot" width="1200" height="800" loading="lazy"></div>
+        <h3>The Build Season</h3>
+        <p>On this robot, I learned four-bar linkage path planning, pneumatics, and effective prototyping. I also learned how to keep a team motivated and stay composed under pressure.</p>
+    </li>
+    <li>
+        <div class="pic"><img src="img/frc-competition.jpg" alt="Quinn with the robot at competition" width="1200" height="800" loading="lazy"></div>
+        <h3>Competition and Gratitude</h3>
+        <p>We ranked as high as 7th of 43 teams before a bent aluminum arm knocked us out. FRC is why I am becoming an engineer, it gave me the skills that got me into OSU research my freshman year. I owe a great deal to my mentors and our alumni.</p>
+    </li>
+</ol>
+</section>
 </main>
 
 <hr>

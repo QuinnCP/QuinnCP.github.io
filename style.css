@@ -2,5 +2,29 @@
 img{width:100%;height:auto}
 nav a{margin-right:1em}
 
-/* Phones and small windows: use most of the screen */
+/* Portfolio: three photos per row, joined by arrows like the PDF */
+.wide{width:90%}
+.steps{list-style:none;margin:24px 0 32px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px 56px}
+.steps li{position:relative}
+.steps h3{font-size:1em;margin:10px 0 4px}
+.steps p{margin:0}
+.pic{position:relative}
+.pic img{display:block;aspect-ratio:3/2;object-fit:cover}
+
+/* Arrow from each photo to the next one in the row */
+.steps li:not(:nth-child(3n)) .pic::before{content:"";position:absolute;left:calc(100% + 8px);top:calc(50% - 1px);width:30px;height:2px;background:#b8420f}
+.steps li:not(:nth-child(3n)) .pic::after{content:"";position:absolute;left:calc(100% + 37px);top:calc(50% - 6px);border:6px solid transparent;border-left:11px solid #b8420f;border-right:0}
+
+/* Arrow from the end of the first row to the start of the second */
+.steps li:nth-child(3)::after{content:"";position:absolute;top:calc(100% + 8px);right:50%;width:calc(200% + 112px);height:22px;box-sizing:border-box;border:solid #b8420f;border-width:0 2px 2px 0;border-bottom-right-radius:6px}
+.steps li:nth-child(4)::before{content:"";position:absolute;bottom:calc(100% + 14px);left:50%;width:2px;height:21px;background:#b8420f}
+.steps li:nth-child(4)::after{content:"";position:absolute;bottom:calc(100% + 4px);left:calc(50% - 5px);border:6px solid transparent;border-top:11px solid #b8420f;border-bottom:0}
+
+/* Phones and small windows: use most of the screen, one photo per row */
 @media (max-width:900px){.container{width:90%}}
+@media (max-width:700px){
+.steps{grid-template-columns:1fr;gap:52px}
+.steps li::before,.steps li::after,.steps .pic::before,.steps .pic::after{display:none!important}
+.steps li:not(:last-child)::before{display:block!important;content:"";position:absolute;top:calc(100% + 10px);bottom:auto;left:50%;width:2px;height:22px;background:#b8420f}
+.steps li:not(:last-child)::after{display:block!important;content:"";position:absolute;top:calc(100% + 31px);bottom:auto;right:auto;left:calc(50% - 5px);width:0;height:0;box-sizing:content-box;border:6px solid transparent;border-top:11px solid #b8420f;border-bottom:0;border-radius:0}
+}
